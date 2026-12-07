@@ -1,6 +1,7 @@
 {
 	"name": "hive-docs",
 	"compatibility_date": "2026-11-01",
+	"routes": [{ "pattern": "docs.hive3747.com/*", "zone_name": "hive3747.com" }],
 	"assets": {
 		"directory": "./.vitepress/dist",
 		"html_handling": "auto-trailing-slash",
